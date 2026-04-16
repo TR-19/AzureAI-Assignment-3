@@ -4,46 +4,42 @@
 
 To implement concepts of Computer Vision, Image Processing, CNN, Image Classification, and RNN using Python.
 
-##  Dataset
-
-* Sample image dataset (Cats vs Dogs)
-* Used for demonstrating image classification
-
-##  Technologies Used
+## Technologies Used
 
 * Python
 * OpenCV
 * NumPy
-* PyTorch (for CNN)
+* PyTorch
 
-##  Models Implemented
+## Implementations
 
 ### 1. Image Processing & Computer Vision
 
 * Loaded image using OpenCV
 * Converted to grayscale
-* Applied edge detection
+* Applied edge detection (Canny)
 
 ### 2. CNN (Convolutional Neural Network)
 
 * Built a simple CNN architecture
-* Used for image classification
+* Demonstrated forward pass using dummy input
+* Used for image classification tasks
 
 ### 3. RNN (Recurrent Neural Network)
 
 * Simulated sequential data processing
-* Demonstrated memory-based learning
+* Demonstrated hidden state updates
 
-##  Output
+## Output
 
-* Image transformations displayed
-* CNN model structure printed
+* Image transformations displayed (Original, Grayscale, Edges)
+* CNN model structure and output printed
 * RNN sequence output generated
 
-##  Conclusion
+## Conclusion
 
-The assignment demonstrates basic understanding of deep learning and computer vision techniques.
+This assignment demonstrates foundational understanding of deep learning and computer vision techniques using simplified implementations.
 
-##  Author
+## Author
 
 Student - AIML Engineering
